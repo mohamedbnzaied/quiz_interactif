@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Culture Générale</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: auto; padding: 20px; }
+    #answers button { display: block; margin: 10px 0; }
+    #timer { font-weight: bold; }
+    #result { margin-top: 20px; font-size: 1.2em; }
+  </style>
+</head>
+<body>
+  <h1>Quiz Culture Générale</h1>
+  <div id="question"></div>
+  <div id="answers"></div>
+  <div id="timer">Temps restant : 10s</div>
+  <button id="validate">Valider</button>
+  <div id="result"></div>
+  <button id="restart" style="display: none;">Recommencer</button>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
+
